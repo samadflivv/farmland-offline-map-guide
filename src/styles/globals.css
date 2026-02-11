@@ -40,3 +40,40 @@ a {
     color-scheme: dark;
   }
 }
+
+
+/* //css given by deepseek */
+/* .location-permission-banner {
+  position: fixed;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+  z-index: 1000;
+  text-align: center;
+}
+
+.offline-overlay {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ffeb3b;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  z-index: 1000;
+}
+
+.info-window h4 {
+  margin: 0 0 8px 0;
+  color: #1a73e8;
+}
+
+.info-window p {
+  margin: 0;
+  font-size: 0.9em;
+  color: #666;
+} */
